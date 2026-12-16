@@ -1,23 +1,18 @@
 {
-  "last_updated": "2026-12-16 13:00:07 UTC",
+  "last_updated": "2026-12-16 21:35:12 UTC",
   "targets": {
-    "Tesla": {
-      "status": "HIT",
-      "count": 1,
-      "matching_tweets": [
-        {
-          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T13:00:07.586288+00:00"
-        }
-      ]
+    "Grok": {
+      "status": "MISS",
+      "count": 0,
+      "matching_tweets": []
     },
-    "Starship": {
+    "DOGE": {
       "status": "HIT",
       "count": 1,
       "matching_tweets": [
         {
-          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T13:00:07.586288+00:00"
+          "text": "Department of Government Efficiency (DOGE) will be legendary.",
+          "created_at": "2026-12-16T21:35:12.242118+00:00"
         }
       ]
     },
@@ -26,10 +21,15 @@
       "count": 0,
       "matching_tweets": []
     },
-    "Grok": {
-      "status": "MISS",
-      "count": 0,
-      "matching_tweets": []
+    "Starship": {
+      "status": "HIT",
+      "count": 1,
+      "matching_tweets": [
+        {
+          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
+          "created_at": "2026-12-16T21:35:12.242095+00:00"
+        }
+      ]
     },
     "Optimus": {
       "status": "HIT",
@@ -37,17 +37,17 @@
       "matching_tweets": [
         {
           "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T13:00:07.586288+00:00"
+          "created_at": "2026-12-16T21:35:12.242095+00:00"
         }
       ]
     },
-    "DOGE": {
+    "Tesla": {
       "status": "HIT",
       "count": 1,
       "matching_tweets": [
         {
-          "text": "Department of Government Efficiency (DOGE) will be legendary.",
-          "created_at": "2026-12-16T13:00:07.586311+00:00"
+          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
+          "created_at": "2026-12-16T21:35:12.242095+00:00"
         }
       ]
     }
