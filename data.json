@@ -1,28 +1,13 @@
 {
-  "last_updated": "2026-12-16 01:46:16 UTC",
+  "last_updated": "2026-12-16 13:00:07 UTC",
   "targets": {
-    "Mars": {
-      "status": "MISS",
-      "count": 0,
-      "matching_tweets": []
-    },
     "Tesla": {
       "status": "HIT",
       "count": 1,
       "matching_tweets": [
         {
           "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T01:46:16.434409+00:00"
-        }
-      ]
-    },
-    "Optimus": {
-      "status": "HIT",
-      "count": 1,
-      "matching_tweets": [
-        {
-          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T01:46:16.434409+00:00"
+          "created_at": "2026-12-16T13:00:07.586288+00:00"
         }
       ]
     },
@@ -32,7 +17,27 @@
       "matching_tweets": [
         {
           "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
-          "created_at": "2026-12-16T01:46:16.434409+00:00"
+          "created_at": "2026-12-16T13:00:07.586288+00:00"
+        }
+      ]
+    },
+    "Mars": {
+      "status": "MISS",
+      "count": 0,
+      "matching_tweets": []
+    },
+    "Grok": {
+      "status": "MISS",
+      "count": 0,
+      "matching_tweets": []
+    },
+    "Optimus": {
+      "status": "HIT",
+      "count": 1,
+      "matching_tweets": [
+        {
+          "text": "Working on Tesla FSD, Optimus and Starship Flight 6 this week!",
+          "created_at": "2026-12-16T13:00:07.586288+00:00"
         }
       ]
     },
@@ -42,14 +47,9 @@
       "matching_tweets": [
         {
           "text": "Department of Government Efficiency (DOGE) will be legendary.",
-          "created_at": "2026-12-16T01:46:16.434427+00:00"
+          "created_at": "2026-12-16T13:00:07.586311+00:00"
         }
       ]
-    },
-    "Grok": {
-      "status": "MISS",
-      "count": 0,
-      "matching_tweets": []
     }
   }
 }
